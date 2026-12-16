@@ -1,10 +1,14 @@
 ### Hi, I'm Hilal 👋
 
-Final-year Computer Science / Data Science student at PTUK (Palestine), interested in data analysis, machine learning and AI tools.
+Final-year Computer Science / Data Science student at PTUK (Palestine). I build software and work with data, and I'm interested in AI tools that make both faster.
 
-**Skills:** Python · SQL · Excel · Google Sheets · Java · JavaScript · Git
+**Programming:** Java · C · Python · JavaScript · HTML · CSS · Git
 
-**Featured project:** [Predicting autism (ASD) status from toddler screening data](https://github.com/hilalhantouli/asd-prediction-qchat): 5 ML models, nested cross-validation and SHAP. Best ROC AUC 0.945.
+**Data & AI:** SQL · pandas · scikit-learn · XGBoost · SHAP
+
+### Projects
+
+**[ASD prediction from toddler screening data](https://github.com/hilalhantouli/asd-prediction-qchat):** compared 5 ML models with nested cross-validation; best ROC AUC 0.945.
 
 **Currently:** AI in the Workplace training at Gaza Sky Geeks.
 
