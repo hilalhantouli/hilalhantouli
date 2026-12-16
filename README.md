@@ -12,4 +12,4 @@ Final-year Computer Science / Data Science student at PTUK (Palestine). I build 
 
 **Currently:** AI in the Workplace training at Gaza Sky Geeks.
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/hilal-hantouli-679503423/)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/hilal-hantouli/)
